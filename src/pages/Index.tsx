@@ -21,7 +21,7 @@ const Index = () => {
       {!videoEnded && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black">
           <video
-            src="/src/assets/intro.mp4" // <-- put your video file in the public/ folder
+            src="/src/assets/intro.webp" // <-- put your video file in the public/ folder
             autoPlay
             muted
             playsInline
